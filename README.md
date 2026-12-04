@@ -10,22 +10,22 @@ The UI tests cover invalid login, user registration with cart functionality, and
 
 ## Tech Stack
 
-- **Language:** JavaScript
-- **UI Automation:** Playwright
-- **Design Pattern:** Page Object Model (POM)
-- **API Testing:** Postman
-- **API Execution:** Newman
-- **Reporting:** Playwright HTML Report and Allure Report
-- **Version Control:** Git and GitHub
-- **Runtime:** Node.js
+* **Language:** JavaScript
+* **UI Automation:** Playwright
+* **Design Pattern:** Page Object Model (POM)
+* **API Testing:** Postman
+* **API Execution:** Newman
+* **Reporting:** Playwright HTML Report and Allure Report
+* **Version Control:** Git and GitHub
+* **Runtime:** Node.js
 
-## Installation & Setup
+## Installation \& Setup
 
 ### Prerequisites
 
-- Node.js
-- npm
-- Git
+* Node.js
+* npm
+* Git
 
 ### Clone the Repository
 
@@ -55,16 +55,19 @@ Allure Command Line is included in the project dependencies and will be installe
 ### Run Individual UI Tests
 
 **Q1 – Invalid Login**
+
 ```bash
 npm run test:q1
 ```
 
 **Q2 – Register and Add Product to Cart**
+
 ```bash
 npm run test:q2
 ```
 
 **Q3 – Product Search and Checkout**
+
 ```bash
 npm run test:q3
 ```
@@ -89,7 +92,7 @@ npm run test:all
 
 ## Reporting
 
-Both Playwright HTML and Allure reports are generated for UI test executions. Screenshots are captured and attached to the test reports.
+Playwright HTML and Allure reports are generated during UI test execution. Screenshots are captured and attached to the test reports.
 
 ### Playwright HTML Report
 
@@ -119,18 +122,11 @@ npm run report:allure:open
 
 Report location: `allure-report/`
 
-### Submitted Reports
-
-Generated HTML and Allure reports are included in the GitHub repository for review.
-
-- Playwright HTML Report: `playwright-report/`
-- Allure Report: `allure-report/`
-
 ## API Test Collection
 
 The Postman collection is available in the `api-tests` directory:
 
-`api-tests/Demo Web Shop API Tests.postman_collection.json`
+`api-tests/Demo Web Shop API Tests.postman\_collection.json`
 
 The collection contains three requests:
 
@@ -140,12 +136,9 @@ The collection contains three requests:
 
 The collection can be executed locally using Newman through `npm run test:api`.
 
-## Online Test Reports
+## Continuous Integration
 
-### UI Testing
-[View UI Allure Report](https://dibya888.github.io/Demo-WebShop-Automation/)
+GitHub Actions automatically runs the UI and API test suites on pushes and pull requests to the `master` branch.
 
-### API Testing
-[View API Newman HTML Report](https://dibya888.github.io/Demo-WebShop-Automation/api-report/)
+Test reports are uploaded as GitHub Actions artifacts and are available for download for 30 days after each workflow run.
 
-[View API Allure Report](https://dibya888.github.io/Demo-WebShop-Automation/api-allure-report/)

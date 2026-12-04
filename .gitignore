@@ -39,3 +39,10 @@ Desktop.ini
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Generated test reports
+playwright-report/
+allure-report/
+api-report/
+api-allure-results/
+api-allure-report/
